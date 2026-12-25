@@ -1,14 +1,16 @@
 # Bruno Rosati
 
-Public investment research with the same evidentiary standard applied to private operations. Entrepreneur operating [Montrega](https://montrega.com), a D2C adaptive fragrance brand I co-founded.
+I co-founded [Montrega](https://montrega.com), a D2C fragrance brand. At Vasant Kunj in Delhi, we sold 98 bottles to 16 customers for ₹106,450. I used the market leaderboard to see how much of the revenue gap across 27 brands came from price, basket size and customer count. [Read the Delhi study](https://github.com/brunorosati/delhi-market-basket).
 
-**[investment-memos](https://github.com/brunorosati/investment-memos)** publishes memos written to a fixed 12-section standard. Every claim tagged `[FACT]`, `[INFERENCE]`, `[ASSUMPTION]` or `[DATA UNAVAILABLE]`. Every multiple and valuation output rebuildable from the premises stated in the memo. Current coverage: Planet Labs (public, with DCF), Sierra vs. Decagon (comparative, private), Brex (private, post-exit).
+**[Research Funnel · one-page brief](https://github.com/brunorosati/investment-memos/blob/main/research-funnel/Research_Brief.pdf)**. I screened nine Indian companies using public filings. For TCS, the direction of the margin trend changes depending on how you treat a legal settlement in the comparison year.
 
-**Operating record.** Co-founded Montrega. Ranked #4 of 37 businesses in cohort (₹4.53L revenue, 30% conversion rate, 60%+ gross margin). Built end-to-end AI outreach pipeline on n8n + Claude API + Airtable. Previously founded OnetoOne, a sneaker resale operation generating US$12K+ across 250+ customers.
+**[Creator Eval](https://github.com/brunorosati/creator-eval-mcp)**. I tested two models on three public influencer campaign reports. Both produced errors that mattered to an analyst, including a view count reported as engagement. The prompts, expected fields and raw responses are public.
 
-**Now.** Studying at [TETR College of Business](https://tetr.com), global rotational program, currently in Shanghai studying at Fudan.
+**[Investment memos](https://github.com/brunorosati/investment-memos)**. Planet Labs with a DCF, Sierra vs. Decagon on private-market pricing, and a retrospective on Brex.
 
 **Looking for.** Investment analyst, research associate, or Founder's Associate roles at early-stage funds and startups. Remote or UAE/Europe/LATAM.
+
+**Education.** [TETR College of Business](https://tetr.com), global rotational program.
 
 **Languages.** Portuguese (native) · Spanish (native) · English (fluent) · Italian (beginner)
 
